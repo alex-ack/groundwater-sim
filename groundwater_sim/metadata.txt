@@ -1,0 +1,17 @@
+[general]
+name=Groundwater Simulator
+qgisMinimumVersion=3.22
+description=2D unconfined-aquifer flow simulator with USGS site lookup, polynomial surrogate, and observed-vs-simulated comparison.
+version=2.1
+author=Alex
+email=
+about=2D Boussinesq groundwater flow on a grid built from a user DEM. Spatially-variable recharge and K supported. Pumping wells from a vector layer. USGS site lookup via the OGC API at api.waterdata.usgs.gov. Polynomial response-surface surrogate for sensitivity sweeps. Exposed as Processing algorithms.
+tracker=
+repository=
+homepage=
+category=Plugins
+icon=icon.png
+experimental=False
+deprecated=False
+hasProcessingProvider=yes
+tags=hydrology,groundwater,simulation,raster,boussinesq,usgs,sensitivity
