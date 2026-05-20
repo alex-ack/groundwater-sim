@@ -1,6 +1,6 @@
 # Groundwater Simulator (QGIS Plugin)
 
-A 2D unconfined-aquifer groundwater flow simulator for QGIS 3.22+. Rebuild of a project that studied groundwater variable development in LA County.
+A 2D unconfined-aquifer groundwater flow simulator for QGIS 3.22+. Heavily abbreviated rebuild of a project that studied groundwater variable development in LA County.
 
 ## Details
 
